@@ -1,0 +1,23 @@
+{
+  "name": "@is-(unknown)/is-function",
+  "version": "1.0.0",
+  "description": "Check if a value's a function.",
+  "homepage": "https://github.com/is-unknown/is-function#readme",
+  "bugs": {
+    "url": "https://github.com/is-unknown/is-function/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/is-unknown/is-function.git"
+  },
+  "license": "Unlicense",
+  "author": "me",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@extremejs/utils": "^1.0.0-beta.22"
+  }
+}
