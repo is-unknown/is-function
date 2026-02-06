@@ -1,6 +1,6 @@
 {
   "name": "@is-(unknown)/is-function",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check if a value's a function.",
   "homepage": "https://github.com/is-unknown/is-function#readme",
   "bugs": {
@@ -18,6 +18,8 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@extremejs/utils": "^1.0.0-beta.22"
+    "@10xly/strict-equals": "^1.0.1",
+    "@extremejs/utils": "^1.0.0-beta.22",
+    "es-typeof": "^1.0.0"
   }
 }
