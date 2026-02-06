@@ -18,7 +18,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@10xly/strict-equals": "^1.0.1",
+    "@10xly/strict-equals": "1.0.0",
     "@extremejs/utils": "^1.0.0-beta.22",
     "es-typeof": "^1.0.0"
   }
